@@ -1,0 +1,14 @@
+---
+import sitemap from "sitemap-ext:config";
+
+sitemap(async ({ addToSitemap }) => {
+  addToSitemap([
+    { slug: "post-1" },
+    { slug: "post-2" },
+    { slug: "post-3" },
+  ]);
+});
+
+const { slug } = Astro.params;
+---
+<html><body><h1>Post: {slug}</h1></body></html>

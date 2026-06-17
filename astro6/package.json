@@ -1,0 +1,1 @@
+{"name":"repro-astro6","type":"module","private":true,"dependencies":{"@astrojs/node":"^10.1.4","@inox-tools/sitemap-ext":"0.9.1","astro":"6.4.8"}}
